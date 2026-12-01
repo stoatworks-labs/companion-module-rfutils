@@ -15,12 +15,12 @@ The [project page](https://stoatworks-labs.com/software/companion-rfutils/) has 
 
 ## Download
 
-**[v1.0.5](https://github.com/stoatworks-labs/companion-module-rfutils/releases/tag/v1.0.5)**
+**[v1.0.6](https://github.com/stoatworks-labs/companion-module-rfutils/releases/tag/v1.0.6)**
 
 This release contains:
 
-- [`companion-module-rfutils-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-rfutils/releases/latest/download/companion-module-rfutils-pkg.tgz) — npm package, 24 KB
-- [`rfutils-1.0.5.tgz`](https://github.com/stoatworks-labs/companion-module-rfutils/releases/download/v1.0.5/rfutils-1.0.5.tgz) — npm package, 24 KB
+- [`companion-module-rfutils-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-rfutils/releases/latest/download/companion-module-rfutils-pkg.tgz) — npm package, 25 KB
+- [`rfutils-1.0.6.tgz`](https://github.com/stoatworks-labs/companion-module-rfutils/releases/download/v1.0.6/rfutils-1.0.6.tgz) — npm package, 25 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-rfutils/releases](https://github.com/stoatworks-labs/companion-module-rfutils/releases).
 
